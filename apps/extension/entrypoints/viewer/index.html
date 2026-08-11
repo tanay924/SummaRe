@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Skimmer</title>
+    <style>
+      .startup-fallback {
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        gap: 0.5rem;
+        padding: 2rem;
+        color: #202521;
+        background: #e9ece8;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+        text-align: center;
+      }
+
+      .startup-fallback h1,
+      .startup-fallback p {
+        margin: 0;
+      }
+
+      .startup-fallback p {
+        color: #687069;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="startup-fallback" role="status" aria-live="polite">
+        <h1>Research Skimmer</h1>
+        <p>Starting the PDF viewer…</p>
+      </main>
+    </div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

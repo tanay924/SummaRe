@@ -1,0 +1,40 @@
+{
+  "name": "@research-skimmer/evaluation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run src",
+    "draft": "tsx src/draft-manifest.ts ../../benchmark/manifest.json",
+    "validate": "tsx src/validate.ts ../../benchmark/manifest.json",
+    "acquire": "tsx src/acquire.ts ../../benchmark/manifest.json ../../benchmark/cache ../../benchmark/reports/acquisition.json",
+    "audit-manifest": "tsx src/audit-manifest.ts ../../benchmark/manifest.json ../../benchmark/cache ../../benchmark/reports/reference-audit.json",
+    "audit-routing": "tsx src/audit-routing.ts ../../benchmark/manifest.json ../../benchmark/cache ../../benchmark/reports/routing-hint-audit.json",
+    "apply-ai-review": "tsx src/apply-ai-review.ts ../../benchmark/manifest.json ../../benchmark/ai-review-decisions.json",
+    "apply-audit-pages": "tsx src/apply-audit-pages.ts ../../benchmark/manifest.json ../../benchmark/reports/reference-audit.json",
+    "inspect-paper": "tsx src/inspect-paper.ts",
+    "review-pack": "tsx src/review-pack.ts ../../benchmark/manifest.json ../../benchmark/review",
+    "run-live": "tsx src/run-live.ts",
+    "score": "tsx src/score-cli.ts"
+  },
+  "dependencies": {
+    "@research-skimmer/schemas": "workspace:*",
+    "@research-skimmer/shared": "workspace:*",
+    "pdfjs-dist": "6.2.108",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "tsx": "4.23.11",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  }
+}

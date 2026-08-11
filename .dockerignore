@@ -1,0 +1,10 @@
+.git
+.wxt
+**/.output
+**/dist
+**/*.tsbuildinfo
+**/node_modules
+coverage
+**/.env
+**/.env.local
+*.log

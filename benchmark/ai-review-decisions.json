@@ -1,0 +1,747 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewer": "Codex (GPT-5; independent second AI pass)",
+  "reviewedAt": "2026-08-09T20:37:34.861Z",
+  "reviewMethod": "FULL_TEXT_AI_REVIEW",
+  "scope": "Independent second AI review of all 40 cached full-text PDFs, every retained reference, metadata, taxonomy, layouts, compatibility, licenses, audit reports, scoring, and review tooling. This is not human review.",
+  "decisions": [
+    {
+      "paperId": "comorbidities-covid-meta",
+      "notes": "Profile and layout accepted. Replaced a symptom result with the review's central quantitative comorbidity result.",
+      "replaceReferences": [
+        {
+          "id": "comorbidities-covid-meta-finding",
+          "kind": "FINDING",
+          "summary": "Hypertension was the most prevalent comorbidity (21.1%), followed by diabetes (9.7%), cardiovascular disease (8.4%), and respiratory disease (1.5%).",
+          "sourceQuote": "The most prevalent comorbidities were hypertension (21.1%, 95% CI: 13.0–27.2%) and diabetes (9.7%, 95% CI: 7.2–12.2%), followed by cardiovascular disease (8.4%, 95% CI: 3.8–13.8%) and respiratory system disease (1.5%, 95% CI: 0.9–2.1%).",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "mental-disorder-onset-meta",
+      "notes": "Added the explicit systematic-review methodology, restored the true objective and main pooled result, and removed a knowledge-gap sentence that had been mislabeled as a study limitation.",
+      "profile": {
+        "methodologies": ["SYSTEMATIC_REVIEW", "META_ANALYSIS"]
+      },
+      "removeReferenceIds": ["mental-disorder-onset-meta-limitation"],
+      "replaceReferences": [
+        {
+          "id": "mental-disorder-onset-meta-question",
+          "kind": "QUESTION",
+          "summary": "The review aimed to provide robust global estimates of age at onset for mental disorders.",
+          "sourceQuote": "To provide robust, global epidemiological estimates of age at onset for mental disorders, we conducted a PRISMA/MOOSE-compliant systematic review with meta-analysis of birth cohort/cross-sectional/cohort studies, representative of the general population, reporting age at onset for any ICD/DSM- mental disorders, identified in PubMed/Web of Science (up to 16/05/2020) (PROSPERO:CRD42019143015).",
+          "sourcePage": 1
+        },
+        {
+          "id": "mental-disorder-onset-meta-finding",
+          "kind": "FINDING",
+          "summary": "Across 192 studies and 708,561 people, 34.6%, 48.4%, and 62.5% of those with a mental disorder had onset before ages 14, 18, and 25 respectively; peak onset was 14.5 years.",
+          "sourceQuote": "Across 192 studies (n = 708,561) included, the proportion of individuals with onset of any mental disorders before the ages of 14, 18, 25 were 34.6%, 48.4%, 62.5%, and peak age was 14.5 years (k = 14, median = 18, interquartile range (IQR) = 11–34).",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "healthcare-workers-mental-health-meta",
+      "notes": "Profile and layout accepted. Replaced a broad interpretation with the pooled prevalence estimates that a skimmer should surface.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "healthcare-workers-mental-health-meta-finding",
+          "kind": "FINDING",
+          "summary": "Pooled prevalence was 23.2% for anxiety, 22.8% for depression, and 38.9% for insomnia among healthcare workers.",
+          "sourceQuote": "Anxiety was assessed in 12 studies, with a pooled prevalence of 23.2% and depression in 10 studies, with a prevalence rate of 22.8%. A subgroup analysis revealed gender and occupational differences with female HCPs and nurses exhibiting higher rates of affective symptoms compared to male and medical staff respectively. Finally, insomnia prevalence was estimated at 38.9% across 5 studies.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "chronic-kidney-disease-meta",
+      "notes": "Profile and layout accepted. Replaced background and future-work sentences with the explicit objective and pooled prevalence result.",
+      "replaceReferences": [
+        {
+          "id": "chronic-kidney-disease-meta-question",
+          "kind": "QUESTION",
+          "summary": "The review sought to estimate global CKD prevalence by stage, geography, gender, and age.",
+          "sourceQuote": "Thus we sought to determine the prevalence of CKD globally, by stage, geographical location, gender and age.",
+          "sourcePage": 1
+        },
+        {
+          "id": "chronic-kidney-disease-meta-finding",
+          "kind": "FINDING",
+          "summary": "Estimated global CKD prevalence was 13.4% across stages 1–5 and 10.6% across stages 3–5.",
+          "sourceQuote": "Global mean(95%CI) CKD prevalence of 5 stages 13.4%(11.7–15.1%), and stages 3–5 was 10.6%(9.2–12.2%).",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "covid-general-mental-health-review",
+      "notes": "Profile and layout accepted. Replaced a search-method sentence with the main prevalence ranges and added the author-stated heterogeneity limitation.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "covid-general-mental-health-review-finding",
+          "kind": "FINDING",
+          "summary": "Across included countries, reported symptom rates varied widely: anxiety 6.33–50.9%, depression 14.6–48.3%, PTSD 7–53.8%, distress 34.43–38%, and stress 8.1–81.9%.",
+          "sourceQuote": "Relatively high rates of symptoms of anxiety (6.33% to 50.9%), depression (14.6% to 48.3%), post-traumatic stress disorder (7% to 53.8%), psychological distress (34.43% to 38%), and stress (8.1% to 81.9%) are reported in the general population during the COVID-19 pandemic in China, Spain, Italy, Iran, the US, Turkey, Nepal, and Denmark.",
+          "sourcePage": 2
+        }
+      ],
+      "addReferences": [
+        {
+          "id": "covid-general-mental-health-review-limitation",
+          "kind": "LIMITATION",
+          "summary": "The authors noted substantial heterogeneity across the included studies.",
+          "sourceQuote": "A significant degree of heterogeneity was noted across studies.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "polypharmacy-definitions-review",
+      "notes": "Profile and layout accepted. Replaced background/method confusion with the stated review objective and central definition-frequency result.",
+      "replaceReferences": [
+        {
+          "id": "polypharmacy-definitions-review-question",
+          "kind": "QUESTION",
+          "summary": "The review aimed to identify and summarize how polypharmacy is defined in the literature.",
+          "sourceQuote": "A systematic review was conducted to identify and summarise polypharmacy definitions in existing literature.",
+          "sourcePage": 1
+        },
+        {
+          "id": "polypharmacy-definitions-review-finding",
+          "kind": "FINDING",
+          "summary": "The most common definition was five or more daily medications (46.4% of articles), while thresholds ranged from two or more to 11 or more medicines.",
+          "sourceQuote": "The most commonly reported definition of polypharmacy was the numerical definition of five or more medications daily (n = 51, 46.4% of articles), with definitions ranging from two or more to 11 or more medicines.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "global-autism-prevalence-review",
+      "notes": "Added the social-science domain because the review explicitly analyzes sociodemographic determinants; restored its objective, quantitative prevalence result, and author-stated quality-appraisal limitation.",
+      "profile": {
+        "domains": ["MEDICINE_HEALTH", "SOCIAL_SCIENCE"]
+      },
+      "replaceReferences": [
+        {
+          "id": "global-autism-prevalence-review-question",
+          "kind": "QUESTION",
+          "summary": "The review synthesized worldwide autism prevalence estimates and examined sources of variation.",
+          "sourceQuote": "Using a systematic review, we synthesized estimates of the prevalence of autism worldwide.",
+          "sourcePage": 1
+        },
+        {
+          "id": "global-autism-prevalence-review-finding",
+          "kind": "FINDING",
+          "summary": "Ninety-nine estimates from 71 studies published since 2012 yielded a median autism prevalence of 100 per 10,000, with substantial variation.",
+          "sourceQuote": "Since 2012, 99 estimates from 71 studies were published indicating a global autism prevalence that ranges within and across regions, with a median prevalence of 100/10,000 (range: 1.09/10,000 to 436.0/10,000).",
+          "sourcePage": 1
+        }
+      ],
+      "addReferences": [
+        {
+          "id": "global-autism-prevalence-review-limitation",
+          "kind": "LIMITATION",
+          "summary": "Synthesizing methodological features prevented the authors from appraising individual study quality.",
+          "sourceQuote": "A limitation of this review is that synthesizing methodological features precludes a quality appraisal of studies.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "implicit-bias-healthcare-review",
+      "notes": "Profile and layout accepted. Replaced generic background and screening-method text with the review question and central evidence result.",
+      "replaceReferences": [
+        {
+          "id": "implicit-bias-healthcare-review-question",
+          "kind": "QUESTION",
+          "summary": "The review examined whether healthcare professionals display implicit biases toward patients.",
+          "sourceQuote": "This review examines the evidence that healthcare professionals display implicit biases towards patients.",
+          "sourcePage": 1
+        },
+        {
+          "id": "implicit-bias-healthcare-review-finding",
+          "kind": "FINDING",
+          "summary": "Thirty-five articles found implicit bias; every study testing correlations found higher implicit bias associated with lower quality of care.",
+          "sourceQuote": "Thirty five articles found evidence of implicit bias in healthcare professionals; all the studies that investigated correlations found a significant positive relationship between level of implicit bias and lower quality of care.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "bnt162b2-vaccine-rct",
+      "notes": "Trial profile, table-heavy layout, and efficacy result accepted. Replaced pandemic background with the explicit phase 2/3 trial objective.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "bnt162b2-vaccine-rct-question",
+          "kind": "QUESTION",
+          "summary": "The phase 2/3 trial evaluated BNT162b2 safety, immunogenicity, and efficacy in preventing Covid-19 in people aged 16 or older.",
+          "sourceQuote": "Here, we report safety and efficacy findings from the phase 2/3 part of a global phase 1/2/3 trial evaluating the safety, immunogenicity, and efficacy of 30 μg of BNT162b2 in preventing Covid-19 in persons 16 years of age or older.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "mrna1273-vaccine-rct",
+      "notes": "Trial profile and table-heavy layout accepted. Replaced background and a malformed metadata splice with the trial objective and clean primary efficacy result.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "mrna1273-vaccine-rct-question",
+          "kind": "QUESTION",
+          "summary": "The COVE phase 3 trial assessed mRNA-1273 safety and efficacy in preventing SARS-CoV-2 infection.",
+          "sourceQuote": "The Coronavirus Efficacy (COVE) phase 3 trial was launched in late July 2020 to assess the safety and efficacy of the mRNA-1273 vaccine in preventing SARS-CoV-2 infection.",
+          "sourcePage": 2
+        },
+        {
+          "id": "mrna1273-vaccine-rct-finding",
+          "kind": "FINDING",
+          "summary": "Symptomatic Covid-19 occurred in 185 placebo recipients and 11 mRNA-1273 recipients, corresponding to 94.1% vaccine efficacy.",
+          "sourceQuote": "Symptomatic Covid-19 illness was confirmed in 185 participants in the placebo group (56.5 per 1000 person-years; 95% confidence interval [CI], 48.7 to 65.3) and in 11 participants in the mRNA-1273 group (3.3 per 1000 person-years; 95% CI, 1.7 to 6.0); vaccine efficacy was 94.1% (95% CI, 89.3 to 96.8%; P<0.001).",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "dexamethasone-covid-rct",
+      "notes": "Corrected the cached preliminary report title. Trial profile and layout accepted; expanded the mortality result to preserve the prespecified respiratory-support subgroup boundary.",
+      "title": "Dexamethasone in Hospitalized Patients with Covid-19 — Preliminary Report",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "dexamethasone-covid-rct-question",
+          "kind": "QUESTION",
+          "summary": "The RECOVERY trial evaluated dexamethasone in patients hospitalized with Covid-19.",
+          "sourceQuote": "Here, we report the preliminary results of the controlled, open-label Randomized Evaluation of Covid-19 Therapy (RECOVERY) trial of dexamethasone in patients hospitalized with Covid-19.",
+          "sourcePage": 2
+        },
+        {
+          "id": "dexamethasone-covid-rct-finding",
+          "kind": "FINDING",
+          "summary": "Dexamethasone lowered 28-day mortality overall (22.9% vs 25.7%; rate ratio 0.83), with benefit among patients receiving invasive ventilation or oxygen but not among those receiving no respiratory support.",
+          "sourceQuote": "Overall, 482 patients (22.9%) in the dexamethasone group and 1110 patients (25.7%) in the usual care group died within 28 days after randomization (age-adjusted rate ratio, 0.83; 95% confidence interval [CI], 0.75 to 0.93; P<0.001). The proportional and absolute between-group differences in mortality varied considerably according to the level of respiratory support that the patients were receiving at the time of randomization. In the dexamethasone group, the incidence of death was lower than that in the usual care group among patients receiving invasive mechanical ventilation (29.3% vs. 41.4%; rate ratio, 0.64; 95% CI, 0.51 to 0.81) and among those receiving oxygen without invasive mechanical ventilation (23.3% vs. 26.2%; rate ratio, 0.82; 95% CI, 0.72 to 0.94) but not among those who were receiving no respiratory support at randomization (17.8% vs. 14.0%; rate ratio, 1.19; 95% CI, 0.91 to 1.55).",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "remdesivir-severe-covid-rct",
+      "notes": "Trial profile and table-heavy layout accepted. Replaced background and a secondary exploratory observation with the randomized design and primary null result.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "remdesivir-severe-covid-rct-question",
+          "kind": "QUESTION",
+          "summary": "The trial assessed the effectiveness and safety of intravenous remdesivir versus placebo in adults hospitalized with severe Covid-19.",
+          "sourceQuote": "This was an investigator-initiated, individually randomised, placebo-controlled, double-blind trial to assess the effectiveness and safety of intravenous remdesivir in adults (aged ≥18 years) admitted to hospital with severe COVID-19.",
+          "sourcePage": 3
+        },
+        {
+          "id": "remdesivir-severe-covid-rct-finding",
+          "kind": "FINDING",
+          "summary": "Remdesivir was not associated with a statistically significant difference in time to clinical improvement.",
+          "sourceQuote": "Remdesivir use was not associated with a difference in time to clinical improvement (hazard ratio 1.23 [95% CI 0.87–1.75]).",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "thrombosis-covid-cohort",
+      "notes": "Cohort profile and layout accepted. Restored the stated purpose, central thrombotic-event rate, and a genuine design anchor for the interpretation boundary.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "thrombosis-covid-cohort-question",
+          "kind": "QUESTION",
+          "summary": "The study assessed thrombotic risk in severe SARS-CoV-2 infection.",
+          "sourceQuote": "Our purpose was to assess thrombotic risk in severe forms of SARS-CoV-2 infection.",
+          "sourcePage": 1
+        },
+        {
+          "id": "thrombosis-covid-cohort-finding",
+          "kind": "FINDING",
+          "summary": "Sixty-four clinically relevant thrombotic complications occurred among 150 patients, with pulmonary embolism in 16.7%.",
+          "sourceQuote": "Sixty-four clinically relevant thrombotic complications were diagnosed in 150 patients, mainly pulmonary embolisms (16.7%).",
+          "sourcePage": 1
+        },
+        {
+          "id": "thrombosis-covid-cohort-causality-boundary",
+          "kind": "INTERPRETATION_BOUNDARY",
+          "summary": "The prospective Covid-19 cohort used propensity-score matching against non-Covid-19 ARDS patients; this non-randomized comparison supports association estimates, not treatment-causal conclusions.",
+          "sourceQuote": "All patients referred to 4 intensive care units (ICUs) from two centers of a French tertiary hospital for acute respiratory distress syndrome (ARDS) due to COVID-19 between March 3rd and 31st 2020 were included. Medical history, symptoms, biological data and imaging were prospectively collected. Propensity score matching was performed to analyze the occurrence of thromboembolic events between non-COVID-19 ARDS and COVID-19 ARDS patients.",
+          "sourcePage": 1,
+          "notes": "Design-based interpretation boundary anchored to the paper's methods."
+        }
+      ]
+    },
+    {
+      "paperId": "kidney-disease-covid-cohort",
+      "notes": "Cohort profile and layout accepted. Replaced outbreak background and advice with the study objective, central adjusted association, and prospective-cohort design anchor.",
+      "replaceReferences": [
+        {
+          "id": "kidney-disease-covid-cohort-question",
+          "kind": "QUESTION",
+          "summary": "The study estimated AKI prevalence and evaluated associations between abnormal kidney function and in-hospital death in Covid-19.",
+          "sourceQuote": "Since information on kidney disease in patients with COVID-19 is limited, we determined the prevalence of acute kidney injury (AKI) in patients with COVID-19. Further, we evaluated the association between markers of abnormal kidney function and death in patients with COVID-19.",
+          "sourcePage": 2
+        },
+        {
+          "id": "kidney-disease-covid-cohort-finding",
+          "kind": "FINDING",
+          "summary": "Adjusted Cox models reported hazard ratios of 2.10 for elevated baseline creatinine, 3.97 for elevated blood urea nitrogen, 3.51 for stage-2 AKI, and 4.38 for stage-3 AKI.",
+          "sourceQuote": "Cox proportional hazard regression confirmed that elevated baseline serum creatinine (hazard ratio: 2.10, 95% confidence interval: 1.36–3.26), elevated baseline blood urea nitrogen (3.97, 2.57–6.14), AKI stage 1 (1.90, 0.76–4.76), stage 2 (3.51, 1.49–8.26), stage 3 (4.38, 2.31–8.31)",
+          "sourcePage": 2
+        },
+        {
+          "id": "kidney-disease-covid-cohort-causality-boundary",
+          "kind": "INTERPRETATION_BOUNDARY",
+          "summary": "This prospective cohort identifies prognostic associations but cannot by itself establish that kidney abnormalities cause death.",
+          "sourceQuote": "This was a prospective cohort study of 701 patients with COVID-19 admitted in a tertiary teaching hospital that also encompassed three affiliates following this major outbreak in Wuhan in 2020 of whom 113 (16.1%) died in hospital.",
+          "sourcePage": 2,
+          "notes": "Design-based interpretation boundary anchored to the paper's methods."
+        }
+      ]
+    },
+    {
+      "paperId": "critical-covid-nyc-cohort",
+      "notes": "Cohort profile and table-heavy layout accepted. Restored the study need, repaired encoding in the adjusted result, and anchored the boundary to the prospective observational design.",
+      "sourceLicense": "Publicly accessible via PubMed Central; publisher copyright and reuse terms apply",
+      "replaceReferences": [
+        {
+          "id": "critical-covid-nyc-cohort-question",
+          "kind": "QUESTION",
+          "summary": "The study characterized epidemiology, clinical course, and outcomes among critically ill Covid-19 patients in New York City.",
+          "sourceQuote": "Here, we characterise the epidemiology, clinical course, and risk factors for in-hospital mortality among a cohort of adults with COVID-19-related critical illness admitted to two hospitals in New York City during the first month of the city’s outbreak.",
+          "sourcePage": 2
+        },
+        {
+          "id": "critical-covid-nyc-cohort-finding",
+          "kind": "FINDING",
+          "summary": "Older age, chronic cardiac and pulmonary disease, and higher IL-6 and D-dimer concentrations were independently associated with in-hospital mortality.",
+          "sourceQuote": "In the multivariable Cox model, older age (adjusted hazard ratio [aHR] 1.31 [1.09–1.57] per 10-year increase), chronic cardiac disease (aHR 1.76 [1.08–2.86]), chronic pulmonary disease (aHR 2.94 [1.48–5.84]), higher concentrations of interleukin-6 (aHR 1.11 [95% CI 1.02–1.20] per decile increase), and higher concentrations of D-dimer (aHR 1.10 [1.01–1.19] per decile increase) were independently associated with in-hospital mortality.",
+          "sourcePage": 2
+        },
+        {
+          "id": "critical-covid-nyc-cohort-causality-boundary",
+          "kind": "INTERPRETATION_BOUNDARY",
+          "summary": "The prospective observational cohort can identify mortality risk associations but cannot establish those risk factors as causes.",
+          "sourceQuote": "This prospective observational cohort study took place at two NewYork-Presbyterian hospitals affiliated with Columbia University Irving Medical Center in northern Manhattan.",
+          "sourcePage": 2,
+          "notes": "Design-based interpretation boundary anchored to the paper's methods."
+        }
+      ]
+    },
+    {
+      "paperId": "frontline-worker-covid-cohort",
+      "notes": "Cohort profile and layout accepted. Replaced the knowledge gap with the explicit objective, repaired encoding, and anchored the boundary to the observational design.",
+      "replaceReferences": [
+        {
+          "id": "frontline-worker-covid-cohort-question",
+          "kind": "QUESTION",
+          "summary": "The study compared Covid-19 risk in frontline healthcare workers and the general community and assessed the relationship with PPE adequacy.",
+          "sourceQuote": "We sought to assess risk of COVID-19 among front-line health-care workers compared with the general community and the effect of personal protective equipment (PPE) on risk.",
+          "sourcePage": 2
+        },
+        {
+          "id": "frontline-worker-covid-cohort-finding",
+          "kind": "FINDING",
+          "summary": "Frontline healthcare workers had adjusted HR 11.61 for reporting a positive test versus the community; inverse-probability weighting for testing and selection reduced the adjusted HR to 3.40.",
+          "sourceQuote": "Compared with the general community, front-line health-care workers were at increased risk for reporting a positive COVID-19 test (adjusted HR 11.61, 95% CI 10.93–12.33). To account for differences in testing frequency between front-line health-care workers and the general community and possible selection bias, an inverse probability-weighted model was used to adjust for the likelihood of receiving a COVID-19 test (adjusted HR 3.40, 95% CI 3.37–3.43).",
+          "sourcePage": 2
+        },
+        {
+          "id": "frontline-worker-covid-cohort-causality-boundary",
+          "kind": "INTERPRETATION_BOUNDARY",
+          "summary": "The self-reported prospective observational design remains vulnerable to testing and selection bias and does not alone prove occupational causation.",
+          "sourceQuote": "We did a prospective, observational cohort study in the UK and the USA of the general community, including front-line health-care workers, using self-reported data from the COVID Symptom Study smartphone application (app).",
+          "sourcePage": 2,
+          "notes": "Design-based interpretation boundary anchored to the paper's methods."
+        }
+      ]
+    },
+    {
+      "paperId": "providers-covid-qualitative",
+      "notes": "Qualitative profile and mixed layout accepted. Expanded the main finding from an empty theme count to the three substantive themes.",
+      "replaceReferences": [
+        {
+          "id": "providers-covid-qualitative-finding",
+          "kind": "FINDING",
+          "summary": "The analysis identified duty and responsibility, challenges of Covid-19 ward work, and resilience amid those challenges.",
+          "sourceQuote": "Three theme categories emerged from data analysis. The first was “being fully responsible for patients’ wellbeing—‘this is my duty’”. The second category was “challenges of working on COVID-19 wards”. The third category was “resilience amid challenges”.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "caregivers-covid-qualitative",
+      "notes": "Qualitative profile and layout accepted. Expanded a single-theme excerpt to the complete four-theme result so the reference represents the study rather than one secondary observation.",
+      "replaceReferences": [
+        {
+          "id": "caregivers-covid-qualitative-finding",
+          "kind": "FINDING",
+          "summary": "Nurses described early negative emotions, coping strategies, growth under pressure, and positive emotions coexisting with negative ones.",
+          "sourceQuote": "The psychological experience of nurses caring for COVID-19 patients can be summarized into 4 themes. First, negative emotions present in early stage consisting of fatigue, discomfort, and helplessness was caused by high-intensity work, fear and anxiety, and concern for patients and family members. Second, self-coping styles included psychological and life adjustment, altruistic acts, team support, and rational cognition. Third, we found growth under pressure, which included increased affection and gratefulness, development of professional responsibility, and self-reflection. Finally, we showed that positive emotions occurred simultaneously with negative emotions.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "long-covid-services-qualitative",
+      "notes": "Qualitative profile and layout accepted. Restored the lived-experience objective and reclassified the detailed themes from a false limitation into a finding.",
+      "replaceReferences": [
+        {
+          "id": "long-covid-services-qualitative-question",
+          "kind": "QUESTION",
+          "summary": "The study documented lived experience of long Covid, including healthcare access and ideas for improving services.",
+          "sourceQuote": "We sought to document such patients’ lived experience, including accessing and receiving healthcare and ideas for improving services.",
+          "sourcePage": 1
+        },
+        {
+          "id": "long-covid-services-qualitative-limitation",
+          "kind": "FINDING",
+          "summary": "Participants described varied relapsing symptoms, loss and stigma, difficulty obtaining diagnosis and care, fragmented services, and inconsistent therapeutic relationships.",
+          "sourceQuote": "Analysis revealed a confusing illness with many, varied and often relapsing-remitting symptoms and uncertain prognosis; a heavy sense of loss and stigma; difficulty accessing and navigating services; difficulty being taken seriously and achieving a diagnosis; disjointed and siloed care (including inability to access specialist services); variation in standards (e.g. inconsistent criteria for seeing, investigating and referring patients); variable quality of the therapeutic relationship (some participants felt well supported while others felt “fobbed off”); and possible critical events (e.g. deterioration after being unable to access services).",
+          "sourcePage": 1,
+          "notes": "This is a substantive qualitative finding, not a limitation of the study."
+        }
+      ]
+    },
+    {
+      "paperId": "video-consulting-qualitative",
+      "notes": "Qualitative profile and layout accepted. Preserved both the reported advantages and the technical and consultation-scope boundaries in the central finding; removed an implementation result mislabeled as a study limitation.",
+      "removeReferenceIds": ["video-consulting-qualitative-limitation"],
+      "replaceReferences": [
+        {
+          "id": "video-consulting-qualitative-finding",
+          "kind": "FINDING",
+          "summary": "Participants valued video’s visual communication, especially for working people and those with mobility or mental-health problems, but technical problems were common and clinicians said routine use required more reliable, integrated systems.",
+          "sourceQuote": "Participants reported positive experiences of VC, and stated that VC was particularly helpful for them as working people and people with mobility or mental health problems. VCs were considered superior to telephone consultations in providing visual cues and reassurance, building rapport, and improving communication. Technical problems, however, were common. Clinicians felt, for routine use, VCs must be more reliable and seamlessly integrated with appointment systems, which would require upgrading of current NHS IT systems.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "cells-outer-space-lab",
+      "notes": "Corrected the primary methodology to field experiment because the controlled exposure occurred on the exterior of the ISS; restored the experiment objective and quantitative survival result.",
+      "profile": {
+        "methodologies": ["FIELD_EXPERIMENT"]
+      },
+      "replaceReferences": [
+        {
+          "id": "cells-outer-space-lab-question",
+          "kind": "QUESTION",
+          "summary": "The study tested whether dried radioresistant bacterial cell pellets could survive exposure outside the ISS.",
+          "sourceQuote": "To test our hypothesis, we placed dried cell pellets of the radioresistant bacteria Deinococcus spp. in aluminum plate wells in exposure panels attached to the outside of the International Space Station (ISS).",
+          "sourcePage": 1
+        },
+        {
+          "id": "cells-outer-space-lab-finding",
+          "kind": "FINDING",
+          "summary": "Dried Deinococcus cell pellets 500 μm thick survived three years of space exposure and repaired DNA damage after cultivation.",
+          "sourceQuote": "Dried deinococcal cell pellets of 500 μm thickness were alive after 3 years of space exposure and repaired DNA damage at cultivation.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "petroleum-soil-communities-lab",
+      "notes": "Experimental profile and layout accepted. Restored the laboratory objective and removed a fungal succession result that had been mislabeled as a limitation.",
+      "removeReferenceIds": ["petroleum-soil-communities-lab-limitation"],
+      "replaceReferences": [
+        {
+          "id": "petroleum-soil-communities-lab-question",
+          "kind": "QUESTION",
+          "summary": "The experiment studied bacterial and fungal succession across three soils under 6% and 25% petroleum contamination.",
+          "sourceQuote": "We studied bacterial and fungal successions in three different soils with high petroleum contents (6 and 25%) in a laboratory experiment.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "roots-compact-soil-lab",
+      "notes": "Removed the unsupported engineering domain and added the observational field-chronosequence component alongside the laboratory experiment; replaced the evidence gap and secondary result with the stated synthesis objective and main conclusion.",
+      "profile": {
+        "methodologies": ["LAB_EXPERIMENT", "OBSERVATIONAL_OTHER"],
+        "domains": ["NATURAL_SCIENCE"]
+      },
+      "replaceReferences": [
+        {
+          "id": "roots-compact-soil-lab-question",
+          "kind": "QUESTION",
+          "summary": "The study sought to reconcile conflicting views by examining the two-way interaction between soil structure and root traits.",
+          "sourceQuote": "Here we attempt to reconcile disparate views allowing for the two-way interaction between soil structure and root traits, i.e. changes in soil structure due to plants and changes in root growth due to soil structure.",
+          "sourcePage": 1
+        },
+        {
+          "id": "roots-compact-soil-lab-finding",
+          "kind": "FINDING",
+          "summary": "Roots compacted the rhizosphere only when initial soil structure lacked sufficient well-connected macropore volume.",
+          "sourceQuote": "We conclude that roots compact the rhizosphere only if the initial soil structure does not offer a sufficient volume of well-connected macropores.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "temperature-mosquito-lab",
+      "notes": "Experimental profile and layout accepted. Replaced general background with the explicit temperature experiment objective and repaired degree-symbol encoding in the result.",
+      "replaceReferences": [
+        {
+          "id": "temperature-mosquito-lab-question",
+          "kind": "QUESTION",
+          "summary": "The experiment tested how constant rearing temperatures affected survival, fecundity, and development across Aedes albopictus life stages.",
+          "sourceQuote": "As mosquito bionomics is critically affected by temperature, we experimentally investigated the influence of different constant rearing temperatures (10, 15, 25, and 30 °C) on the survival rates, fecundity, and developmental times of different life stages of Ae. albopictus using a laboratory colony established from specimens collected in northern Italy.",
+          "sourcePage": 1
+        },
+        {
+          "id": "temperature-mosquito-lab-finding",
+          "kind": "FINDING",
+          "summary": "Temperate larvae developed at 10 °C and maintained comparable survival at 15 °C, although no blood feeding occurred at the lower temperatures.",
+          "sourceQuote": "We found that temperate Ae. albopictus immature stages are better adapted to colder temperatures: temperate larvae were able to develop even at 10 °C and at 15 °C, larval survivorship was comparable to the one observed at warmer conditions. Nonetheless, at these lower temperatures, we did not observe any blood-feeding activity.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "resnet",
+      "notes": "ML methods profile and two-column layout accepted. Retained the central residual-learning proposal and replaced the generic finding with the headline ImageNet result.",
+      "replaceReferences": [
+        {
+          "id": "resnet-question",
+          "kind": "QUESTION",
+          "summary": "The paper introduced residual learning to make substantially deeper neural networks easier to train.",
+          "sourceQuote": "We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously.",
+          "sourcePage": 1
+        },
+        {
+          "id": "resnet-finding",
+          "kind": "FINDING",
+          "summary": "A 152-layer residual-network ensemble achieved 3.57% ImageNet test error and won the ILSVRC 2015 classification task.",
+          "sourceQuote": "On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers—8× deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "attention-transformer",
+      "notes": "ML methods profile and single-column layout accepted. Replaced a secondary parsing result with the main machine-translation quality and training-efficiency result.",
+      "replaceReferences": [
+        {
+          "id": "attention-transformer-finding",
+          "kind": "FINDING",
+          "summary": "The Transformer reached 28.4 BLEU on WMT English-to-German and 41.8 BLEU on English-to-French while training in 3.5 days on eight GPUs.",
+          "sourceQuote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "bert",
+      "notes": "Full-text question and benchmark result are central and supported; ML methods profile and two-column layout accepted without correction."
+    },
+    {
+      "paperId": "unet",
+      "notes": "ML methods profile, biomedical domain, and two-column layout accepted. Replaced background with the proposed network and data-augmentation strategy.",
+      "replaceReferences": [
+        {
+          "id": "unet-question",
+          "kind": "QUESTION",
+          "summary": "The paper proposed a network and augmentation-heavy training strategy for biomedical segmentation with few annotated examples.",
+          "sourceQuote": "In this paper, we present a network and training strategy that relies on the strong use of data augmentation to use the available annotated samples more efficiently.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "flashattention",
+      "notes": "Combined ML/systems profile and two-column layout accepted because the paper evaluates both model outcomes and system performance. Replaced prior-work criticism with the central measured speedups.",
+      "replaceReferences": [
+        {
+          "id": "flashattention-finding",
+          "kind": "FINDING",
+          "summary": "FlashAttention produced 15% end-to-end speedup on BERT-large, 3× on GPT-2, and 2.4× on Long Range Arena versus the cited baselines.",
+          "sourceQuote": "FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3× speedup on GPT-2 (seq. length 1K), and 2.4× speedup on long-range arena (seq. length 1K-4K).",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "vllm",
+      "notes": "Systems profile and two-column layout accepted. Replaced a trailing secondary sentence with the headline throughput result and removed a prior-system problem mislabeled as this study's limitation.",
+      "sourceLicense": "CC BY 4.0",
+      "removeReferenceIds": ["vllm-limitation"],
+      "replaceReferences": [
+        {
+          "id": "vllm-finding",
+          "kind": "FINDING",
+          "summary": "vLLM improved throughput by 2–4× at comparable latency versus FasterTransformer and Orca, with larger gains for longer sequences and larger models.",
+          "sourceQuote": "Our evaluations show that vLLM improves the throughput of popular LLMs by 2-4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "zero-memory-optimization",
+      "notes": "Corrected the taxonomy to systems evaluation only and expanded the headline result with its model-size, GPU-count, and throughput conditions. Two-column layout accepted.",
+      "profile": {
+        "methodologies": ["SYSTEMS_EVALUATION"],
+        "adapters": ["SYSTEMS_EVALUATION"]
+      },
+      "replaceReferences": [
+        {
+          "id": "zero-memory-optimization-finding",
+          "kind": "FINDING",
+          "summary": "ZeRO trained models over 100 billion parameters on 400 GPUs at 15 petaflops, an 8× model-size and 10× achievable-performance increase over the stated prior state of the art.",
+          "sourceQuote": "We implement and evaluate ZeRO: it trains large models of over 100B parameter with super-linear speedup on 400 GPUs, achieving throughput of 15 Petaflops. This represents an 8x increase in model size and 10x increase in achievable performance over state-of-the-art.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "ray-distributed-framework",
+      "notes": "Systems profile and two-column layout accepted. Replaced broad motivation with the explicit Ray proposal and expanded the throughput claim with its empty-task workload and cluster-size conditions.",
+      "replaceReferences": [
+        {
+          "id": "ray-distributed-framework-question",
+          "kind": "QUESTION",
+          "summary": "The paper presented Ray as a distributed system addressing the performance and flexibility requirements of emerging AI applications.",
+          "sourceQuote": "In this paper, we consider these requirements and present Ray—a distributed system to address them.",
+          "sourcePage": 1
+        },
+        {
+          "id": "ray-distributed-framework-finding",
+          "kind": "FINDING",
+          "summary": "On an embarrassingly parallel empty-task workload, Ray exceeded 1 million tasks/s at 60 nodes, 1.8 million tasks/s at 100 nodes, and processed 100 million tasks in 54 seconds.",
+          "sourceQuote": "In Figure 8b, we evaluate this ability on an embarrassingly parallel workload of empty tasks, increasing the cluster size on the x-axis. We observe near-perfect linearity in progressively increasing task throughput. Ray exceeds 1 million tasks per second throughput at 60 nodes and continues to scale linearly beyond 1.8 million tasks per second at 100 nodes. The rightmost data point shows that Ray can process 100 million tasks in less than a minute (54s), with minimum variability.",
+          "sourcePage": 9
+        }
+      ]
+    },
+    {
+      "paperId": "virtual-economy-market-interventions",
+      "notes": "Econometric profile, cross-domain labels, two-column layout, question, and central finding are supported. Added the authors' data, horizon, and market-coverage limitations for the causal estimates.",
+      "addReferences": [
+        {
+          "id": "virtual-economy-market-interventions-limitation",
+          "kind": "LIMITATION",
+          "summary": "The estimates cover item-level prices and volume over a short-to-medium horizon; the data lack player interactions, direct illicit-trading prevalence, and complete market coverage.",
+          "sourceQuote": "Our study estimates causal effects of two main policy interventions on economic and trading activity in the OSRS virtual economy. We conduct our analysis with data on item trading, over a number of months around new market interventions. As such, we are able to estimate causal effects on trading prices and volume at the item-level, in the short to medium time-run. As we do not have data on player-level interactions, we cannot further analyze the effects on player behavior as a whole. Furthermore, we only observe prices in the real-world trading market (for virtual currency), and cannot analyze the prevalence of real-world trading directly. Lastly, our data cover the majority of OSRS trading data, though not the whole market, as it is sourced in partnership with RuneLite.",
+          "sourcePage": 8
+        }
+      ]
+    },
+    {
+      "paperId": "judge-design-clustering",
+      "notes": "Added theoretical analysis because the paper derives and proves estimator properties alongside Monte Carlo and empirical revisits. Equation-heavy layout accepted; replaced the one-estimator finding and removed a prior-estimator problem mislabeled as this paper's limitation.",
+      "profile": {
+        "methodologies": ["ECONOMETRIC_ANALYSIS", "SIMULATION_MODELING", "THEORETICAL_ANALYSIS"]
+      },
+      "removeReferenceIds": ["judge-design-clustering-limitation"],
+      "replaceReferences": [
+        {
+          "id": "judge-design-clustering-finding",
+          "kind": "FINDING",
+          "summary": "The paper proposed two multidimensional-clustering estimators—one correcting extra-dependence bias in cluster JIVE and one absorbing all but one clustering dimension with removable fixed effects—and demonstrated their empirical relevance.",
+          "sourceQuote": "We propose two estimators that are many instrument bias free, also in multidimensional clustered judge designs. The first generalises the one dimensional cluster jackknife instrumental variable estimator, by removing from this estimator the additional bias terms due to the extra dependence in the data. The second models all but one clustering dimensions by fixed effects and we show how these numerous fixed effects can be removed without introducing extra bias. A Monte-Carlo experiment and the revisitation of two judge designs show the empirical relevance of properly accounting for multidimensional clustering in estimation.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "regularized-deepiv",
+      "notes": "Added theoretical analysis because formal guarantees are a central contribution alongside econometric and synthetic evaluations. Equation-heavy layout accepted; replaced prior-method limitations with the paper's own method and guarantees.",
+      "sourceLicense": "CC0 1.0",
+      "profile": {
+        "methodologies": ["ECONOMETRIC_ANALYSIS", "SIMULATION_MODELING", "THEORETICAL_ANALYSIS"]
+      },
+      "replaceReferences": [
+        {
+          "id": "regularized-deepiv-finding",
+          "kind": "FINDING",
+          "summary": "Regularized DeepIV avoids uniqueness, minimax-oracle, and model-selection limitations while converging to a least-norm IV solution and supporting oracle-rate model selection.",
+          "sourceQuote": "In this paper, we present the first method and analysis that can avoid all three limitations, while still enabling general function approximation. Specifically, we propose a minimax-oracle-free method called Regularized DeepIV (RDIV) regression that can converge to the least-norm IV solution. Our method consists of two stages: first, we learn the conditional distribution of covariates, and by utilizing the learned distribution, we learn the estimator by minimizing a Tikhonov-regularized loss function. We further show that our method allows model selection procedures that can achieve the oracle rates in the misspecified regime.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "rd-external-validity",
+      "notes": "Added theoretical analysis because identification results and uniform confidence-band theory are central alongside Monte Carlo and empirical illustrations. Equation-heavy limit-stress layout accepted.",
+      "profile": {
+        "methodologies": ["ECONOMETRIC_ANALYSIS", "SIMULATION_MODELING", "THEORETICAL_ANALYSIS"]
+      },
+      "replaceReferences": [
+        {
+          "id": "rd-external-validity-finding",
+          "kind": "FINDING",
+          "summary": "A locally linear treatment-effects assumption extends the treatment-effect derivative and enables identification plus uniform confidence bands for extrapolated effects.",
+          "sourceQuote": "We further introduce a locally linear treatment effects assumption, which extends the scope of the TED and enables identification and the construction of a uniform confidence band for extrapolated effects.",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "paperId": "neural-tangent-kernel",
+      "notes": "Theoretical profile and equation-heavy layout accepted. Replaced a theorem presented as a research question with the paper's stated infinite-width training-dynamics objective; removed a background statement mislabeled as a limitation.",
+      "removeReferenceIds": ["neural-tangent-kernel-limitation"],
+      "replaceReferences": [
+        {
+          "id": "neural-tangent-kernel-question",
+          "kind": "QUESTION",
+          "summary": "The paper investigated fully connected networks at infinite width and described the dynamics of their network functions during training.",
+          "sourceQuote": "In this paper, we investigate fully connected networks in this infinite-width limit, and describe the dynamics of the network function fθ during training.",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "neural-scaling-laws",
+      "notes": "Removed simulation/modeling because the paper's central evidence is empirical scaling experiments rather than simulated system behavior. ML benchmark profile, mixed layout, question, and main power-law finding otherwise accepted.",
+      "profile": {
+        "methodologies": ["ML_BENCHMARK"],
+        "adapters": ["ML_EVALUATION"]
+      }
+    },
+    {
+      "paperId": "deep-double-descent",
+      "notes": "Removed theoretical analysis because the paper presents empirical evidence and experiments without theorem or proposition results. Mixed layout and ML benchmark profile accepted; replaced a result presented as the question with the stated empirical purpose.",
+      "profile": {
+        "methodologies": ["ML_BENCHMARK"]
+      },
+      "replaceReferences": [
+        {
+          "id": "deep-double-descent-question",
+          "kind": "QUESTION",
+          "summary": "The paper tested conventional views about how model complexity, training time, and sample size affect generalization in modern deep learning.",
+          "sourceQuote": "In this paper, we present empirical evidence that both reconcile and challenge some of the above “conventional wisdoms.”",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "paperId": "gravitational-waves",
+      "notes": "Natural-science observational profile and two-column layout accepted. Restored the report's central objective, repaired significance encoding, and removed the generic association-versus-causation boundary as inapplicable to a direct physical detection study.",
+      "sourceLicense": "CC BY 4.0",
+      "removeReferenceIds": ["gravitational-waves-causality-boundary"],
+      "replaceReferences": [
+        {
+          "id": "gravitational-waves-question",
+          "kind": "QUESTION",
+          "summary": "The paper reported the first direct detection of gravitational waves and observation of a binary black-hole merger.",
+          "sourceQuote": "A century after the fundamental predictions of Einstein and Schwarzschild, we report the first direct detection of gravitational waves and the first direct observation of a binary black hole system merging to form a single black hole.",
+          "sourcePage": 1
+        },
+        {
+          "id": "gravitational-waves-finding",
+          "kind": "FINDING",
+          "summary": "GW150914 had matched-filter SNR 24 and an estimated false-alarm rate below one event per 203,000 years, exceeding 5.1σ significance.",
+          "sourceQuote": "The signal was observed with a matched-filter signal-to-noise ratio of 24 and a false alarm rate estimated to be less than 1 event per 203 000 years, equivalent to a significance greater than 5.1σ.",
+          "sourcePage": 1
+        }
+      ]
+    }
+  ]
+}

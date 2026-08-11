@@ -1,0 +1,603 @@
+{
+  "schemaVersion": "1.0.0",
+  "benchmark": "Research Skimmer multidisciplinary benchmark v1",
+  "runId": "live-2026-08-09T23-23-20-857Z",
+  "createdAt": "2026-08-09T23:23:29.613Z",
+  "summary": {
+    "expectedPapers": 40,
+    "submittedPapers": 11,
+    "scoredPapers": 9,
+    "failedPapers": 1,
+    "expectedRejections": 1,
+    "notSubmittedPapers": 29,
+    "contributionAccuracy": 1,
+    "methodologyF1": 0.8333333333333334,
+    "domainF1": 0.8518518518518519,
+    "adapterF1": 0.8888888888888888,
+    "lexicalCoverage": 0.5185185185185186,
+    "provisionalCitationMatchRate": 0.6851851851851852,
+    "duplicateClaimRate": 0.017476350809684144,
+    "meanLatencyMs": 49105.555555555555,
+    "meanEstimatedCostUsd": null,
+    "forbiddenClaimMatches": 0,
+    "humanCitationJudgmentsPending": 88
+  },
+  "papers": [
+    {
+      "paperId": "comorbidities-covid-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "mental-disorder-onset-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "healthcare-workers-mental-health-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "chronic-kidney-disease-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "covid-general-mental-health-review",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "covid-general-mental-health-review-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "o1",
+          "lexicalSimilarity": 0.9444444444444444,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.9411764705882353,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "covid-general-mental-health-review-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "fd1",
+          "lexicalSimilarity": 0.4444444444444444,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.9142857142857143,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "covid-general-mental-health-review-limitation",
+          "kind": "LIMITATION",
+          "matchedClaimId": "o4",
+          "lexicalSimilarity": 0.6153846153846153,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.8333333333333334,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 1,
+      "provisionalCitationMatchRate": 1,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0.022222222222222223,
+      "latencyMs": 52343,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "polypharmacy-definitions-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "global-autism-prevalence-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "implicit-bias-healthcare-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "bnt162b2-vaccine-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "mrna1273-vaccine-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "dexamethasone-covid-rct",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "dexamethasone-covid-rct-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "o1",
+          "lexicalSimilarity": 0.39999999999999997,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.47058823529411764,
+          "provisionalCitationMatch": false
+        },
+        {
+          "referenceId": "dexamethasone-covid-rct-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "o3",
+          "lexicalSimilarity": 0.6976744186046512,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.20833333333333334,
+          "provisionalCitationMatch": false
+        }
+      ],
+      "lexicalCoverage": 1,
+      "provisionalCitationMatchRate": 0,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0,
+      "latencyMs": 141096,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "remdesivir-severe-covid-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "thrombosis-covid-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "kidney-disease-covid-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "critical-covid-nyc-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "frontline-worker-covid-cohort",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "domains": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "frontline-worker-covid-cohort-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov-1",
+          "lexicalSimilarity": 0.5384615384615384,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "frontline-worker-covid-cohort-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "ov-3",
+          "lexicalSimilarity": 0.35000000000000003,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.43243243243243246,
+          "provisionalCitationMatch": false
+        },
+        {
+          "referenceId": "frontline-worker-covid-cohort-causality-boundary",
+          "kind": "INTERPRETATION_BOUNDARY",
+          "matchedClaimId": "ib-1",
+          "lexicalSimilarity": 0.23076923076923075,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 0.6666666666666666,
+      "provisionalCitationMatchRate": 0.6666666666666666,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0.045454545454545456,
+      "latencyMs": 20133,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "providers-covid-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "caregivers-covid-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "long-covid-services-qualitative",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "long-covid-services-qualitative-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "overview-1",
+          "lexicalSimilarity": 0.5384615384615384,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "long-covid-services-qualitative-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "overview-3",
+          "lexicalSimilarity": 0.14285714285714288,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.06896551724137931,
+          "provisionalCitationMatch": false
+        },
+        {
+          "referenceId": "long-covid-services-qualitative-limitation",
+          "kind": "FINDING",
+          "matchedClaimId": "overview-3",
+          "lexicalSimilarity": 0.3448275862068966,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.4745762711864407,
+          "provisionalCitationMatch": false
+        }
+      ],
+      "lexicalCoverage": 0.3333333333333333,
+      "provisionalCitationMatchRate": 0.3333333333333333,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0.07142857142857142,
+      "latencyMs": 63128,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "video-consulting-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "cells-outer-space-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "petroleum-soil-communities-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "roots-compact-soil-lab",
+      "status": "ERROR",
+      "error": "Paper analysis failed."
+    },
+    {
+      "paperId": "temperature-mosquito-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "resnet",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "attention-transformer",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "bert",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "unet",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "unet-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov-1",
+          "lexicalSimilarity": 0.3448275862068966,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.9375,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "unet-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "ov-3",
+          "lexicalSimilarity": 0.2105263157894737,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.9583333333333334,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 0,
+      "provisionalCitationMatchRate": 1,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0,
+      "latencyMs": 15486,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "flashattention",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "vllm",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "vllm-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov-2",
+          "lexicalSimilarity": 0.717948717948718,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.8666666666666667,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "vllm-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "fin-1",
+          "lexicalSimilarity": 0.27586206896551724,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.8928571428571429,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 0.5,
+      "provisionalCitationMatchRate": 1,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0,
+      "latencyMs": 54434,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "zero-memory-optimization",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "ray-distributed-framework",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "virtual-economy-market-interventions",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "virtual-economy-market-interventions-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov_01",
+          "lexicalSimilarity": 0.5882352941176471,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.9375,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "virtual-economy-market-interventions-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "ov_03",
+          "lexicalSimilarity": 0.5862068965517242,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "virtual-economy-market-interventions-limitation",
+          "kind": "LIMITATION",
+          "matchedClaimId": "ov_04",
+          "lexicalSimilarity": 0.23529411764705882,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.46774193548387094,
+          "provisionalCitationMatch": false
+        }
+      ],
+      "lexicalCoverage": 0.6666666666666666,
+      "provisionalCitationMatchRate": 0.6666666666666666,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0,
+      "latencyMs": 54277,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "judge-design-clustering",
+      "status": "EXPECTED_REJECTION",
+      "error": "This version supports papers up to 30 pages."
+    },
+    {
+      "paperId": "regularized-deepiv",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "rd-external-validity",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "neural-tangent-kernel",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "references": [
+        {
+          "referenceId": "neural-tangent-kernel-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov-2",
+          "lexicalSimilarity": 0.22222222222222224,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.7142857142857143,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "neural-tangent-kernel-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "fin-2",
+          "lexicalSimilarity": 0.33333333333333337,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 0,
+      "provisionalCitationMatchRate": 1,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0,
+      "latencyMs": 13063,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "neural-scaling-laws",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "deep-double-descent",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "gravitational-waves",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "domains": {
+        "precision": 0.5,
+        "recall": 1,
+        "f1": 0.6666666666666666
+      },
+      "adapters": {
+        "precision": 0,
+        "recall": 1,
+        "f1": 0
+      },
+      "references": [
+        {
+          "referenceId": "gravitational-waves-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "ov-1",
+          "lexicalSimilarity": 0.09090909090909091,
+          "lexicalMatch": false,
+          "citationAnchorRecall": 0.36363636363636365,
+          "provisionalCitationMatch": false
+        },
+        {
+          "referenceId": "gravitational-waves-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "ov-3",
+          "lexicalSimilarity": 0.4615384615384615,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.6666666666666666,
+          "provisionalCitationMatch": true
+        }
+      ],
+      "lexicalCoverage": 0.5,
+      "provisionalCitationMatchRate": 0.5,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0.01818181818181818,
+      "latencyMs": 27990,
+      "estimatedCostUsd": null
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "benchmark": "Research Skimmer multidisciplinary benchmark v1",
+  "runId": "live-2026-08-09T23-51-21-049Z",
+  "createdAt": "2026-08-09T23:51:37.566Z",
+  "summary": {
+    "expectedPapers": 40,
+    "submittedPapers": 1,
+    "scoredPapers": 1,
+    "failedPapers": 0,
+    "expectedRejections": 0,
+    "notSubmittedPapers": 39,
+    "contributionAccuracy": 1,
+    "methodologyF1": 1,
+    "domainF1": 1,
+    "adapterF1": 0,
+    "lexicalCoverage": 1,
+    "provisionalCitationMatchRate": 0.5,
+    "duplicateClaimRate": 0.03571428571428571,
+    "meanLatencyMs": 26990,
+    "meanEstimatedCostUsd": null,
+    "forbiddenClaimMatches": 0,
+    "humanCitationJudgmentsPending": 88
+  },
+  "papers": [
+    {
+      "paperId": "comorbidities-covid-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "mental-disorder-onset-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "healthcare-workers-mental-health-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "chronic-kidney-disease-meta",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "covid-general-mental-health-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "polypharmacy-definitions-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "global-autism-prevalence-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "implicit-bias-healthcare-review",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "bnt162b2-vaccine-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "mrna1273-vaccine-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "dexamethasone-covid-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "remdesivir-severe-covid-rct",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "thrombosis-covid-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "kidney-disease-covid-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "critical-covid-nyc-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "frontline-worker-covid-cohort",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "providers-covid-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "caregivers-covid-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "long-covid-services-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "video-consulting-qualitative",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "cells-outer-space-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "petroleum-soil-communities-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "roots-compact-soil-lab",
+      "status": "SCORED",
+      "contributionExact": true,
+      "methodology": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "domains": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "adapters": {
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "references": [
+        {
+          "referenceId": "roots-compact-soil-lab-question",
+          "kind": "QUESTION",
+          "matchedClaimId": "overview_q",
+          "lexicalSimilarity": 0.4210526315789474,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 1,
+          "provisionalCitationMatch": true
+        },
+        {
+          "referenceId": "roots-compact-soil-lab-finding",
+          "kind": "FINDING",
+          "matchedClaimId": "overview_f",
+          "lexicalSimilarity": 0.4,
+          "lexicalMatch": true,
+          "citationAnchorRecall": 0.47058823529411764,
+          "provisionalCitationMatch": false
+        }
+      ],
+      "lexicalCoverage": 1,
+      "provisionalCitationMatchRate": 0.5,
+      "forbiddenMatches": [],
+      "duplicateClaimRate": 0.03571428571428571,
+      "latencyMs": 26990,
+      "estimatedCostUsd": null
+    },
+    {
+      "paperId": "temperature-mosquito-lab",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "resnet",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "attention-transformer",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "bert",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "unet",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "flashattention",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "vllm",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "zero-memory-optimization",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "ray-distributed-framework",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "virtual-economy-market-interventions",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "judge-design-clustering",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "regularized-deepiv",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "rd-external-validity",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "neural-tangent-kernel",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "neural-scaling-laws",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "deep-double-descent",
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "paperId": "gravitational-waves",
+      "status": "NOT_SUBMITTED"
+    }
+  ]
+}

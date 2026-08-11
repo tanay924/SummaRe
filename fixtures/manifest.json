@@ -1,0 +1,25 @@
+{
+  "notes": "Public URLs used for manual development checks. Verify availability before relying on them in CI.",
+  "papers": [
+    {
+      "name": "Attention Is All You Need",
+      "layout": "Two-column computer-science paper",
+      "url": "https://arxiv.org/pdf/1706.03762"
+    },
+    {
+      "name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "layout": "Two-column computer-science paper with tables",
+      "url": "https://arxiv.org/pdf/1810.04805"
+    },
+    {
+      "name": "Effectiveness of structured exercise program on insulin resistance and quality of life in type 2 diabetes mellitus",
+      "layout": "18-page medical randomized controlled trial with a structured abstract",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0302831&type=printable"
+    },
+    {
+      "name": "Physical activity, weight management, and mental health during COVID-19 lockdown",
+      "layout": "14-page cross-sectional healthcare study used to check causality boundaries",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0302894&type=printable"
+    }
+  ]
+}

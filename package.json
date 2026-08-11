@@ -1,0 +1,37 @@
+{
+  "name": "research-skimmer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.16.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm build:packages && pnpm --parallel --filter @research-skimmer/api --filter @research-skimmer/extension dev",
+    "dev:api": "pnpm build:packages && pnpm --filter @research-skimmer/api dev",
+    "dev:extension": "pnpm build:packages && pnpm --filter @research-skimmer/extension dev",
+    "build:packages": "pnpm --filter @research-skimmer/schemas build && pnpm --filter @research-skimmer/shared build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm build:packages && pnpm -r test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check": "pnpm typecheck && pnpm test && pnpm lint && pnpm build",
+    "benchmark:validate": "pnpm --filter @research-skimmer/evaluation validate",
+    "benchmark:draft": "pnpm --filter @research-skimmer/evaluation draft",
+    "benchmark:acquire": "pnpm --filter @research-skimmer/evaluation acquire",
+    "benchmark:audit": "pnpm --filter @research-skimmer/evaluation audit-manifest",
+    "benchmark:routing-audit": "pnpm --filter @research-skimmer/evaluation audit-routing",
+    "benchmark:apply-ai-review": "pnpm --filter @research-skimmer/evaluation apply-ai-review",
+    "benchmark:apply-audit-pages": "pnpm --filter @research-skimmer/evaluation apply-audit-pages",
+    "benchmark:inspect": "pnpm --filter @research-skimmer/evaluation inspect-paper",
+    "benchmark:review-pack": "pnpm --filter @research-skimmer/evaluation review-pack",
+    "benchmark:run": "pnpm --filter @research-skimmer/evaluation run-live",
+    "benchmark:score": "pnpm --filter @research-skimmer/evaluation score"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.8.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.66.0"
+  }
+}
